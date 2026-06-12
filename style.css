@@ -11,6 +11,24 @@ header {
     display: flex;
 }
 
+body {
+    font-family: "Playwrite GB S Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.section_item:hover {
+    scale: 1.1
+}
+
+.section_item:active {
+    scale: 1
+}
+
 .header_left {
     width: 65%;
     height: 100%;

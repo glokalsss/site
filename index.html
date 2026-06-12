@@ -5,18 +5,22 @@
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://kit.fontawesome.com/f77600b8df.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Caveat:wght@400..700&family=Playwrite+GB+S+Guides:ital@0;1&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
 </head>
 <body>
     <header>
+        </div>
         <div class="header_left">
-            <h1>Имя Фамилия</h1>
+            <h1>Друльченко Роман</h1>
             <div class="bio">
-                <p>Здесь напиши что-нибудь о себе :)</p>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Я прошел курс питон, и прохожу еще курс Фронтенд, на платформе Алгоритмики</p>
             </div>
         </div>
         <div class="header_right">
-            <div class="header_btn">
+            <div class="header_btn" id="scrollBtn">
                 <i class="fa-solid fa-chevron-down"></i>
             </div>
         </div>
@@ -39,7 +43,7 @@
         <section class="projects">
             <h1>Проекты</h1>
             <div class="section_row">
-                <div class="section_item github">
+                <div class="section_item github" id="github">
                     <img src="github_logo.png" alt="">
                 </div>
             </div>
@@ -47,13 +51,13 @@
         <section class="contacts">
             <h1>Контакты</h1>
             <div class="section_row">
-                <div class="section_item">
+                <div class="section_item" id="vk">
                     <img src="vk_logo.png" alt="">
                 </div>
-                <div class="section_item">
+                <div class="section_item" id="tg">
                     <img src="tg_logo.svg" alt="">
                 </div>
-                <div class="section_item">
+                <div class="section_item" id="mail">
                     <img src="email_logo.png" alt="">
                 </div>
             </div>
@@ -64,5 +68,6 @@
             Создано мной в 2023 | Алгоритмика
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
